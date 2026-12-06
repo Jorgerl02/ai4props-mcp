@@ -2,13 +2,20 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.ai4props/directorio",
   "title": "AI4Props",
-  "description": "Spanish directory of software and AI tools for real estate, architecture, interior design, renovation and furniture. Read-only.",
+  "description": "Spanish directory of software and AI tools for real estate, architecture and interior design.",
   "repository": {
     "url": "https://github.com/Jorgerl02/ai4props-mcp",
     "source": "github"
   },
   "websiteUrl": "https://ai4props.com",
   "version": "1.0.0",
+  "icons": [
+    {
+      "src": "https://ai4props.com/icon.png",
+      "mimeType": "image/png",
+      "sizes": ["192x192"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
