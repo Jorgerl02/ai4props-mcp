@@ -8,7 +8,7 @@
   "repository": "https://github.com/Jorgerl02/ai4props-mcp",
   "license": "CC-BY-4.0",
   "keywords": ["inmobiliaria", "arquitectura", "interiorismo", "reformas", "real-estate", "spain", "directory"],
-  "icon": "./assets/icon.png",
+  "icon": "./assets/icon-512.png",
   "documentationUrl": "https://github.com/Jorgerl02/ai4props-mcp#readme",
   "supportUrl": "https://github.com/Jorgerl02/ai4props-mcp/issues",
   "privacyPolicyUrl": "https://ai4props.com/privacidad"
