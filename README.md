@@ -97,11 +97,7 @@ Todas son de solo lectura (`readOnlyHint`).
 
 [`skills/ai4props`](skills/ai4props) es una skill que enseña a un asistente a elegir, filtrar y comparar software e IA del sector con estos datos: entender el encargo, mirar primero lo que el usuario ya paga, comparar con los criterios de cada tarea, dar el precio del plan que cubre su caso y comprobar lo propio del mercado español (RGPD, facturación, portales, imágenes virtuales). Funciona con el MCP o, sin él, con el JSON abierto.
 
-- **Claude Code:** viene con el plugin (ver [Conectarlo](#conectarlo)). Si prefieres solo la skill, copia la carpeta a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto).
-
-  ```bash
-  git clone https://github.com/Jorgerl02/ai4props-mcp && cp -r ai4props-mcp/skills/ai4props ~/.claude/skills/
-  ```
+- **Claude Code:** viene con el plugin (ver [Conectarlo](#conectarlo)). Si prefieres solo la skill, descarga este repositorio y copia la carpeta `skills/ai4props` a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto).
 
 - **Claude (web y escritorio):** comprime la carpeta `ai4props` en un .zip y súbela en Ajustes → Capacidades → Skills.
 

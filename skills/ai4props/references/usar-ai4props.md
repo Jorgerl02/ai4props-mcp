@@ -72,14 +72,14 @@ Campos de cada herramienta: `slug`, `nombre`, `urlFicha`, `url`, `empresa`, `gru
 
 Ejemplos:
 
+Con el JSON ya descargado como `herramientas.json`:
+
 ```bash
 # Render con IA, en español y con plan gratis
-curl -s https://ai4props.com/datos/herramientas.json \
-  | jq '.herramientas[] | select((.categorias|index("render-con-ia")) and .interfazEnEspanol and .planGratis) | {nombre, precio, urlFicha}'
+jq '.herramientas[] | select((.categorias|index("render-con-ia")) and .interfazEnEspanol and .planGratis) | {nombre, precio, urlFicha}' herramientas.json
 
 # CRM inmobiliarios que mencionan idealista en sus integraciones
-curl -s https://ai4props.com/datos/herramientas.json \
-  | jq '.herramientas[] | select(.categoriaPrincipal=="crm-inmobiliario") | select(any(.integraciones[]; test("idealista"; "i"))) | .nombre'
+jq '.herramientas[] | select(.categoriaPrincipal=="crm-inmobiliario") | select(any(.integraciones[]; test("idealista"; "i"))) | .nombre' herramientas.json
 ```
 
 ```python
