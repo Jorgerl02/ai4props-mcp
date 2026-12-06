@@ -16,7 +16,23 @@ https://ai4props.com/mcp
 
 **Claude (web y escritorio):** Ajustes → Conectores → Añadir conector personalizado → URL `https://ai4props.com/mcp`.
 
-**Claude Code:**
+**Claude Code (plugin con el MCP y la skill):** dentro de Claude Code, escribe
+
+```
+/plugin install ai4props --marketplace Jorgerl02/ai4props-mcp
+```
+
+En versiones anteriores a la 2.1.275, en dos pasos desde la terminal:
+
+```bash
+claude plugin marketplace add Jorgerl02/ai4props-mcp
+```
+
+```bash
+claude plugin install ai4props@ai4props
+```
+
+Si solo quieres el MCP:
 
 ```bash
 claude mcp add --transport http ai4props https://ai4props.com/mcp
@@ -81,7 +97,7 @@ Todas son de solo lectura (`readOnlyHint`).
 
 [`skills/ai4props`](skills/ai4props) es una skill que enseña a un asistente a elegir, filtrar y comparar software e IA del sector con estos datos: entender el encargo, mirar primero lo que el usuario ya paga, comparar con los criterios de cada tarea, dar el precio del plan que cubre su caso y comprobar lo propio del mercado español (RGPD, facturación, portales, imágenes virtuales). Funciona con el MCP o, sin él, con el JSON abierto.
 
-- **Claude Code:** copia la carpeta a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto).
+- **Claude Code:** viene con el plugin (ver [Conectarlo](#conectarlo)). Si prefieres solo la skill, copia la carpeta a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto).
 
   ```bash
   git clone https://github.com/Jorgerl02/ai4props-mcp && cp -r ai4props-mcp/skills/ai4props ~/.claude/skills/
@@ -93,7 +109,7 @@ La carpeta `evals/` tiene los casos de prueba con los que se mide.
 
 ## Licencia
 
-Este repositorio (documentación, skill y `server.json`) y los datos que sirve `https://ai4props.com/mcp` se publican con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (texto completo en [`LICENSE`](LICENSE)): puedes reutilizarlos, también con fines comerciales, citando a AI4Props con un enlace a la fuente (https://ai4props.com).
+Este repositorio (documentación, skill, plugin y `server.json`) y los datos que sirve `https://ai4props.com/mcp` se publican con licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (texto completo en [`LICENSE`](LICENSE)): puedes reutilizarlos, también con fines comerciales, citando a AI4Props con un enlace a la fuente (https://ai4props.com).
 
 El servidor se ejecuta en ai4props.com; aquí no está su código.
 
@@ -104,6 +120,7 @@ El servidor se ejecuta en ai4props.com; aquí no está su código.
 Remote, read-only MCP server for [AI4Props](https://ai4props.com), a Spanish-language directory of software and AI tools for real estate, architecture, interior design, renovation and furniture, focused on the Spanish market. No account or key needed.
 
 - **URL:** `https://ai4props.com/mcp` (Streamable HTTP)
+- **Claude Code plugin (MCP + skill):** `/plugin install ai4props --marketplace Jorgerl02/ai4props-mcp`
 - **Tools:** `listar_tareas`, `buscar_herramientas`, `ver_herramienta`, `comparar_herramientas`, `listar_cursos`. Data and search are in Spanish: translate queries to Spanish.
 - **ChatGPT:** remote MCP servers are supported in developer mode; see [OpenAI's guide](https://developers.openai.com/api/docs/guides/developer-mode) (no authentication).
 - **Data:** human-reviewed listings with list prices (source and verification date; «desde» is the cheapest paid plan), published plans, free-plan details, Spanish UI, AI, platforms, integrations and in-house tests. Licensed CC BY 4.0.

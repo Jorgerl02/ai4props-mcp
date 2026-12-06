@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "ai4props": {
+      "type": "http",
+      "url": "https://ai4props.com/mcp"
+    }
+  }
+}

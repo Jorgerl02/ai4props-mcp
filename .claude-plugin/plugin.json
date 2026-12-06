@@ -1,0 +1,15 @@
+{
+  "name": "ai4props",
+  "displayName": "AI4Props",
+  "version": "1.0.0",
+  "description": "Directorio español de software e IA para inmobiliarias, arquitectura, interiorismo, reformas y muebles: precios de lista con fuente y fecha, planes, plan gratis y criterios para elegir.",
+  "author": { "name": "AI4Props", "url": "https://ai4props.com" },
+  "homepage": "https://ai4props.com/datos#mcp",
+  "repository": "https://github.com/Jorgerl02/ai4props-mcp",
+  "license": "CC-BY-4.0",
+  "keywords": ["inmobiliaria", "arquitectura", "interiorismo", "reformas", "real-estate", "spain", "directory"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://github.com/Jorgerl02/ai4props-mcp#readme",
+  "supportUrl": "https://github.com/Jorgerl02/ai4props-mcp/issues",
+  "privacyPolicyUrl": "https://ai4props.com/privacidad"
+}

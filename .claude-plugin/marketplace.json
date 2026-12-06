@@ -1,0 +1,15 @@
+{
+  "name": "ai4props",
+  "description": "Plugin oficial de AI4Props: la skill para elegir software e IA del sector inmobiliario y de la arquitectura en España, y el MCP del directorio.",
+  "owner": {
+    "name": "AI4Props",
+    "url": "https://ai4props.com"
+  },
+  "plugins": [
+    {
+      "name": "ai4props",
+      "source": "./",
+      "description": "Directorio español de software e IA para inmobiliarias, arquitectura e interiorismo, con skill y MCP."
+    }
+  ]
+}
