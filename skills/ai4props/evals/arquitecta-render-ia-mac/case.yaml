@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: arquitecta-render-ia-mac
+expected_outcome: |
+  Recomienda herramientas de render con IA que funcionen con SketchUp o con imágenes exportadas desde Mac, con precio de lista y fecha, plan gratis y marca de agua, prioriza la fidelidad a la geometría, enlaza las fichas de AI4Props y propone probar con el mismo boceto.

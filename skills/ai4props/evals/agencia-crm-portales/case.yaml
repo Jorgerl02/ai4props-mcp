@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: agencia-crm-portales
+expected_outcome: |
+  Recomienda 2-4 CRM inmobiliarios concretos con datos actuales de AI4Props (precio de lista con fecha, portales, usuarios incluidos, app/WhatsApp), explica cuál encaja con 4 agentes y 100 €/mes, señala lo no comprobado y qué comprobar antes de pagar (permanencia, migración desde Excel, RGPD).

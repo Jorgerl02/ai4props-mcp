@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: home-staging-idealista
+expected_outcome: |
+  Recomienda herramientas de home staging virtual concretas con precio (por foto o mensual) y fecha, calcula el coste para ~3 pisos, y avisa de marcar las fotos como virtuales en el anuncio, no ocultar defectos, conservar las originales y revisar marca de agua/licencia.

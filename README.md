@@ -66,9 +66,24 @@ Todas son de solo lectura (`readOnlyHint`).
 ## Cómo leer los datos
 
 - **Precio:** el precio de lista que publica el fabricante, nunca uno de oferta, con `fuenteUrl` y `verificadoEl`. `precioMaximo` compara el importe «desde» tal cual, sin convertir moneda ni periodo.
+- **Planes:** el «desde» es el plan más barato. `planes[]` dice qué incluye cada uno y si exige pago anual, y `notaPublica` avisa de costes aparte o de pruebas gratis.
 - **`null` significa «sin comprobar»**, no «no». Si un dato es `null`, no lo des por hecho.
 - **Pruebas propias:** cuando hay una, es la misma entrada pasada por cada herramienta, con fecha y firma.
 - Cita la ficha (`urlFicha`) y la fecha de verificación al recomendar.
+
+## Skill para Claude
+
+[`skills/ai4props`](skills/ai4props) es una skill que enseña a un asistente a elegir, filtrar y comparar software e IA del sector con estos datos: entender el encargo, mirar primero lo que el usuario ya paga, comparar con los criterios de cada tarea, dar el precio del plan que cubre su caso y comprobar lo propio del mercado español (RGPD, facturación, portales, imágenes virtuales). Funciona con el MCP o, sin él, con el JSON abierto.
+
+- **Claude Code:** copia la carpeta a `~/.claude/skills/` (o a `.claude/skills/` de tu proyecto).
+
+  ```bash
+  git clone https://github.com/Jorgerl02/ai4props-mcp && cp -r ai4props-mcp/skills/ai4props ~/.claude/skills/
+  ```
+
+- **Claude (web y escritorio):** comprime la carpeta `ai4props` en un .zip y súbela en Ajustes → Capacidades → Skills.
+
+La carpeta `evals/` tiene los casos de prueba con los que se mide.
 
 ## Licencia
 
@@ -85,3 +100,4 @@ Remote, read-only MCP server for [AI4Props](https://ai4props.com), a Spanish-lan
 - **URL:** `https://ai4props.com/mcp` (Streamable HTTP)
 - **Tools:** `listar_tareas`, `buscar_herramientas`, `ver_herramienta`, `comparar_herramientas`, `listar_cursos`
 - **Data:** human-reviewed listings with list prices (source and verification date), free plan, Spanish UI, AI, platforms, integrations and in-house tests. Licensed CC BY 4.0.
+- **Skill:** [`skills/ai4props`](skills/ai4props) teaches an assistant how to choose and compare these tools (in Spanish). Copy it to `~/.claude/skills/` in Claude Code, or zip the folder and upload it in Claude's Settings → Capabilities → Skills.
